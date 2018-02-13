@@ -22,18 +22,5 @@ Desarrollo de una aplicación móvil android que permita la monitorización y pr
 **Social media y APIs:**  Rubén
 
 
-### Distribución de funcionalidades
-
-* Comunes
-    * Pruebas
-    * Definición y obtención de requisitos
-* Requieren sub-grupos
-    * Monitorización actividad(pasos): Enrique, Fran, Rubén.
-    * Interfaz: Elena, Angel
-* Individuales
-    * Perfil de usuario: Elena, Angel
-    * Integración con redes sociales: Rubén
-    * Notificaciones: Elena
-
 
 
