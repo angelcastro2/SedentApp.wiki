@@ -21,6 +21,8 @@ Desarrollo de una aplicación móvil android que permita la monitorización y pr
 
 **Social media y APIs:**  Rubén
 
+### Canal de comunicación: 
+Grupo de Telegram
 
 
 
