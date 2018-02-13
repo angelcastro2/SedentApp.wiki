@@ -1,1 +1,1 @@
-Welcome to the grupoapm wiki!
+Bienvenido al wiki de SedentApp!
