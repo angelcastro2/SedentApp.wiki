@@ -20,8 +20,6 @@ Desarrollo de una aplicación móvil android que permita la monitorización del 
 
 * Un perfil de usuario (información básica de usuario, junto con la altura, peso, longitud de zancada…).
 
-* Funcionalidades disponibles sólo para usuarios autenticados (el resto sólo podrá acceder a información de la aplicación y al sistema de registro).
-
 * Control de movimiento/actividad del usuario, de manera que se sepa si está activo o no.
 
 * Si el usuario pasa demasiado tiempo (establecido por defecto o por el propio usuario) inactivo, se le debe avisar mediante un sistema de alarmas y notificaciones push.
