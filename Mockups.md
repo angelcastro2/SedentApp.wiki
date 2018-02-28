@@ -19,3 +19,27 @@
 * Android Studio
 
 <img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/objetivos_androidstudio.PNG" width="300">
+
+### Menú
+
+* Marvel
+
+<img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/menu_marvel.png" width="300">
+
+
+* Android Studio
+
+<img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/menu_androidStudio.png" width="300">
+
+### Actividad
+
+* Marvel
+
+<img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/actividad_marvel.png" width="300">
+
+<img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/actividad2_marvel.png" width="296">
+
+
+* Android Studio
+
+<img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/actividad_androidStudio.png" width="300">
