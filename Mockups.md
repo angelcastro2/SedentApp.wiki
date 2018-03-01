@@ -47,6 +47,7 @@
 ### Ajustes
 
 * Marvel
+
 <img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/ajustes_marvel.png" 
 width="300">
 
