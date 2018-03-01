@@ -43,3 +43,15 @@
 * Android Studio
 
 <img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/actividad_androidStudio.png" width="300">
+
+### Ajustes
+
+*Marvel
+<img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/ajustes_marvel.png" 
+width="300">
+
+<img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/notificaciones_marvel.png" width="300">
+
+<img src="https://github.com/angelcastro2/SedentApp/blob/master/Documentaci%C3%B3n/Mockups/timer_marvel.png" width="300">
+
+*Android Studio
