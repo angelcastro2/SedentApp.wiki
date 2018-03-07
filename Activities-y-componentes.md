@@ -23,9 +23,6 @@ El servicio de monitorización usará el componente de persistencia
 
 ## Estados de las activities
 
-Que cada uno ponga su activity y lo que puede tener de especial
-
-
 ### Inicio
 
 El componente de inicio posee un único estado, en el cual se cargan los datos actuales de conteo de pasos, peso, distancia recorrida y tiempo de inactividad al iniciar la activity y se muestra al usuario.
