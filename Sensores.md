@@ -1,0 +1,3 @@
+La aplicación realiza la detección de la actividad física por medio de los sensores que se encuentran en el dispositivo, en concreto se emplea el API de Google Fit, más específicamente la Sensors API, para acceder a los mismos. Este API facilita tratar con los datos de sensores proporcionando un contador de pasos fiable y probado.
+
+El acceso a los sensores se realiza en un servicio que funciona siempre en segundo plano para que aunque el usuario cierre la aplicación esta siga registrando la actividad.
