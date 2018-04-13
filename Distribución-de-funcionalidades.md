@@ -28,6 +28,8 @@ Desarrollo de una aplicación móvil android que permita la monitorización del 
 
 * Posibilidad de desactivar las alarmas de inactividad.
 
+* Posibilidad de ajustar la precisión de la longitud de zancada utilizando servicios de geolocalización.
+
 * Fijación de objetivos diarios que ofrezcan motivación (como por ejemplo cuántos pasos/km se quieren recorrer al día, cuánto tiempo de actividad moderada o alta diaria se quiere realizar, etc). 
 
 * Gráficas a partir de los datos diarios/semanales/mensuales. Rachas de objetivos conseguidos.
