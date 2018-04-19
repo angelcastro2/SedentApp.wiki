@@ -3,3 +3,5 @@ alfa-1 https://github.com/angelcastro2/SedentApp/blob/develop/Versiones/SedentAp
 alfa-2 https://github.com/angelcastro2/SedentApp/blob/master/Versiones/SedentApp-alfa-2.apk
 
 alfa-3 https://github.com/angelcastro2/SedentApp/blob/master/Versiones/SedentApp-alfa-3.apk
+
+alfa-4 https://github.com/angelcastro2/SedentApp/blob/master/Versiones/SedentApp-alfa-4.apk
