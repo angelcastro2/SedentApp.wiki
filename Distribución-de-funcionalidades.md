@@ -32,7 +32,7 @@ Desarrollo de una aplicación móvil android que permita la monitorización del 
 
 * Fijación de objetivos diarios que ofrezcan motivación (como por ejemplo cuántos pasos/km se quieren recorrer al día, cuánto tiempo de actividad moderada o alta diaria se quiere realizar, etc). 
 
-* Gráficas a partir de los datos diarios/semanales/mensuales. Rachas de objetivos conseguidos.
+* Gráficas a partir de los datos diarios/mensuales/anuales. Rachas de objetivos conseguidos.
 
 * Monitorización de actividades con API Google Fit. Monitorización del número de pasos diarios, km recorridos…
 
