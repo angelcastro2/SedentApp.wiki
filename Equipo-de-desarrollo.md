@@ -5,11 +5,11 @@
 Desarrollo de una aplicación móvil android que permita la monitorización y prevención del sedentarismo apoyándose en las posibilidades de detección de movimiento de los dipositivos móviles.
 
 ### Miembros
-* Ángel Castro Yáñez
-* Enrique Goberna García
-* Francisco Rúa Barreiro
-* Elena Delamano Freije
-* Rubén Ríos Brea
+* Ángel 
+* Enrique 
+* Francisco 
+* Elena 
+* Rubén 
 
 ### Roles
 	
